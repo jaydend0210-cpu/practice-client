@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "practiceclient",
+	"version": "${version}",
+	"name": "Practice Client",
+	"description": "Mod menu for singleplayer PvP practice.",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.practiceclient.PracticeClient"]
+	},
+	"mixins": ["practiceclient.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

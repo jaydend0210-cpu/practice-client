@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.practiceclient.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"CameraMixin",
+		"EntityMixin",
+		"GameRendererMixin",
+		"SkyRenderingMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
